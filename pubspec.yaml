@@ -1,0 +1,41 @@
+# 迷雾手机（phone-sim-mystery）
+# 一部“别人的手机”里的推理游戏：翻聊天、朋友圈、相册、备忘录、录音，
+# 用 AI 扮演的角色对话推进剧情，收集线索、指认结局。
+# 包名 com.mystery.phonesim 由 flutter create --org com.mystery 生成。
+
+name: phone_sim_mystery
+description: "迷雾手机：一部别人手机里的推理游戏。"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 状态管理：AppState 全局状态机。
+  provider: ^6.1.2
+  # 安全存储：DeepSeek API Key / 地址 / 模型。
+  flutter_secure_storage: ^9.2.2
+  # 轻量存档：按档案名隔离的游戏进度。
+  shared_preferences: ^2.3.2
+  # 网络请求：DeepSeek OpenAI 兼容接口。
+  http: ^1.2.2
+  # 音频播放：提示音 / 录音 / 铃声。
+  just_audio: ^0.9.40
+  # 文件路径：音频缓存等（如需）。
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/script/
+    - assets/images/
+    - assets/audio/
